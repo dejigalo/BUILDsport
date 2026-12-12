@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Sports Super Bot",
+      "hasCanvas": false,
+      "bodyTextLen": 1102,
+      "bodyTextHash": "13c094e07dbce148a4a1f46301701212259b9b6ccd0640f6cbc72384ed92cdd3",
+      "bodyTextPrefix": "Sports Super Bot Sheet Chat Access GUEST ONTARIO SHEET · 2026-12",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Sports Super Bot",
+      "hasCanvas": false,
+      "bodyTextLen": 1259,
+      "bodyTextHash": "a80207b2e8c9e2e164544ad74c0f9bc1761ebbb1331b3b511eaae1663de68b68",
+      "bodyTextPrefix": "Sports Super Bot GUEST ONTARIO SHEET · 2026-12-11 Tonight, price",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: body text changed (1259 -> 1102 chars, hash mismatch)"
+  ]
+}

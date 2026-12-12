@@ -1,0 +1,18 @@
+[
+  {
+    "name": "finalbot",
+    "path": "finalbot",
+    "sha": "bdd51e3213cf96c86d48905fb331240cf26464a1",
+    "size": 0,
+    "url": "https://api.github.com/repos/dejigalo/finalbot/contents/finalbot?ref=main",
+    "html_url": "https://github.com/dejigalo/finalbot/tree/main/finalbot",
+    "git_url": "https://api.github.com/repos/dejigalo/finalbot/git/trees/bdd51e3213cf96c86d48905fb331240cf26464a1",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/dejigalo/finalbot/contents/finalbot?ref=main",
+      "git": "https://api.github.com/repos/dejigalo/finalbot/git/trees/bdd51e3213cf96c86d48905fb331240cf26464a1",
+      "html": "https://github.com/dejigalo/finalbot/tree/main/finalbot"
+    }
+  }
+]

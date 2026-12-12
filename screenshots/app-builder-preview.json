@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Sports Super Bot",
+      "hasCanvas": false,
+      "bodyTextLen": 1259,
+      "bodyTextHash": "103bf3a3190490f7dc19e485782ca6c0c03aceec87ce18175fc40115b936ba23",
+      "bodyTextPrefix": "Sports Super Bot Sheet Chat Access GUEST ONTARIO SHEET · 2026-12",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Sports Super Bot",
+      "hasCanvas": false,
+      "bodyTextLen": 1259,
+      "bodyTextHash": "a80207b2e8c9e2e164544ad74c0f9bc1761ebbb1331b3b511eaae1663de68b68",
+      "bodyTextPrefix": "Sports Super Bot GUEST ONTARIO SHEET · 2026-12-11 Tonight, price",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
